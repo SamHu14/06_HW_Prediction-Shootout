@@ -1,0 +1,52 @@
+# 環境變數檔案
+.env
+
+# Python 相關檔案
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook 檢查點
+.ipynb_checkpoints/
+
+# 虛擬環境
+venv/
+env/
+ENV/
+
+# IDE 檔案
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# 排除 data 資料夾中的 .tif 檔案（但保留其他檔案）
+data/*.tif
+
+# 日誌檔案
+*.log
+
+# 暫存檔案
+*.tmp
+*.temp
